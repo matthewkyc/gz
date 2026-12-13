@@ -139,7 +139,17 @@ function MenuBody({ trip, places, guides, index, onSelect, onClose, onOpenPlace,
           {view === "days" && <DaysList trip={trip} index={index} onSelect={(i) => { onSelect(i); onClose(); }} />}
           {view === "hotels" && <HotelsList trip={trip} places={places} />}
 
-          {guide && <GuideView guide={guide} places={places} onOpenPlace={onOpenPlace} />}
+          {guide && (
+            <GuideView
+              guide={guide}
+              places={places}
+              onOpenPlace={onOpenPlace}
+              onOpenDay={(iso) => {
+                const i = trip.days.findIndex((d) => d.iso === iso);
+                if (i >= 0) { onSelect(i); onClose(); }
+              }}
+            />
+          )}
         </motion.div>
       </AnimatePresence>
     </div>
@@ -220,7 +230,9 @@ function HotelsList({ trip, places }: { trip: Trip; places: Places }) {
 const short = (s: string) => s.replace(/\s*[（(].*?[)）]\s*/g, "").trim();
 const isUnscheduled = (it: GuideItem) => /^Not scheduled/.test(it.when?.en ?? "") || /^未排入/.test(it.when?.zh ?? "");
 
-function GuideView({ guide, places, onOpenPlace }: { guide: GuideSection; places: Places; onOpenPlace: (id: string) => void }) {
+function GuideView({ guide, places, onOpenPlace, onOpenDay }: {
+  guide: GuideSection; places: Places; onOpenPlace: (id: string) => void; onOpenDay: (iso: string) => void;
+}) {
   const { lang, t, ui } = useLang();
 
   // Split the flat item list into groups at each heading.
@@ -278,8 +290,12 @@ function GuideView({ guide, places, onOpenPlace }: { guide: GuideSection; places
                 );
                 return (
                   <li key={i}>
-                    {linked ? (
-                      <button type="button" className="gi gi-link" onClick={() => onOpenPlace(it.placeId!)}>
+                    {linked || it.day ? (
+                      <button
+                        type="button"
+                        className="gi gi-link"
+                        onClick={() => (it.day ? onOpenDay(it.day) : onOpenPlace(it.placeId!))}
+                      >
                         <span className="gi-body">{body}</span>
                         <i className="fa-solid fa-chevron-right menu-chev" aria-hidden />
                       </button>

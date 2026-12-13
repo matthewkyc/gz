@@ -2,13 +2,12 @@
   "stay": 2,
   "date": "Jan 1",
   "dow": "Fri",
-  "theme": "Tianhe rest day, laundry",
+  "theme": "Tianhe rest day",
   "items": [
     {
       "start": "09:00",
       "end": "09:30",
-      "title": "Wake up, laundry",
-      "note": "The wash is started first thing; clothes are hung up after breakfast."
+      "title": "Wake up"
     },
     {
       "start": "09:30",
@@ -102,5 +101,5 @@
       ]
     }
   ],
-  "intro": "Rest day; late start\n09:00: laundry\nAfternoon stroll: Grandview Mall, Tianhe Sports Center, Teemall"
+  "intro": "Rest day; late start\nAfternoon stroll: Grandview Mall, Tianhe Sports Center, Teemall"
 }

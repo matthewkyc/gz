@@ -2,13 +2,13 @@
   "stay": 2,
   "date": "Dec 31",
   "dow": "Thu",
-  "theme": "Dian Dou De, New Year's Eve",
+  "theme": "Dian Dou De, New Year's Eve, laundry",
   "items": [
     {
       "start": "09:00",
       "end": "10:00",
-      "title": "Get up, get ready",
-      "note": "Dian Dou De serves as brunch; no separate breakfast needed."
+      "title": "Get up, laundry",
+      "note": "The wash is started first thing and hung up before leaving at 10:00. Dian Dou De serves as brunch; no separate breakfast needed."
     },
     {
       "start": "10:00",
@@ -169,5 +169,5 @@
       "note": "The countdown is skipped, avoiding the crowds around Huacheng Square and Canton Tower."
     }
   ],
-  "intro": "Dim sum brunch at Dian Dou De\nAfternoon: Option A Tianhe Road mall walk / Option B free time\nEarly New Year's Eve dinner; Tianhe Road lights"
+  "intro": "09:00: laundry\nDim sum brunch at Dian Dou De\nAfternoon: Option A Tianhe Road mall walk / Option B free time\nEarly New Year's Eve dinner; Tianhe Road lights"
 }

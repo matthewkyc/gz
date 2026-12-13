@@ -807,7 +807,8 @@
         {
           "start": "16:45",
           "end": "18:30",
-          "title": "Laundry and rest at the hotel"
+          "title": "Laundry and rest at the hotel",
+          "note": "The wash is started on arrival and hung up before leaving for dinner at 18:30; it dries overnight."
         },
         {
           "start": "18:30",
@@ -1624,7 +1625,8 @@
         {
           "start": "17:30",
           "end": "18:30",
-          "title": "Laundry, rest"
+          "title": "Laundry, rest",
+          "note": "The wash is started on arrival and hung up before leaving for dinner at 18:30."
         },
         {
           "start": "18:30",
@@ -2406,13 +2408,13 @@
       "stay": 2,
       "date": "Dec 31",
       "dow": "Thu",
-      "theme": "Dian Dou De, New Year's Eve",
+      "theme": "Dian Dou De, New Year's Eve, laundry",
       "items": [
         {
           "start": "09:00",
           "end": "10:00",
-          "title": "Get up, get ready",
-          "note": "Dian Dou De serves as brunch; no separate breakfast needed."
+          "title": "Get up, laundry",
+          "note": "The wash is started first thing and hung up before leaving at 10:00. Dian Dou De serves as brunch; no separate breakfast needed."
         },
         {
           "start": "10:00",
@@ -2576,19 +2578,18 @@
           "note": "The countdown is skipped, avoiding the crowds around Huacheng Square and Canton Tower."
         }
       ],
-      "intro": "Dim sum brunch at Dian Dou De\nAfternoon: Option A Tianhe Road mall walk / Option B free time\nEarly New Year's Eve dinner; Tianhe Road lights"
+      "intro": "09:00: laundry\nDim sum brunch at Dian Dou De\nAfternoon: Option A Tianhe Road mall walk / Option B free time\nEarly New Year's Eve dinner; Tianhe Road lights"
     },
     {
       "stay": 2,
       "date": "Jan 1",
       "dow": "Fri",
-      "theme": "Tianhe rest day, laundry",
+      "theme": "Tianhe rest day",
       "items": [
         {
           "start": "09:00",
           "end": "09:30",
-          "title": "Wake up, laundry",
-          "note": "The wash is started first thing; clothes are hung up after breakfast."
+          "title": "Wake up"
         },
         {
           "start": "09:30",
@@ -2682,7 +2683,7 @@
           ]
         }
       ],
-      "intro": "Rest day; late start\n09:00: laundry\nAfternoon stroll: Grandview Mall, Tianhe Sports Center, Teemall"
+      "intro": "Rest day; late start\nAfternoon stroll: Grandview Mall, Tianhe Sports Center, Teemall"
     },
     {
       "stay": 2,

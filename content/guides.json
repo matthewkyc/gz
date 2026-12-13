@@ -1711,6 +1711,84 @@
       ]
     },
     {
+      "id": "laundry",
+      "icon": "fa-soap",
+      "title": {
+        "en": "Laundry day",
+        "zh": "洗衣日"
+      },
+      "subtitle": {
+        "en": "Four washes, every 4 days",
+        "zh": "四次洗衣，每隔4天"
+      },
+      "intro": {
+        "en": "Washes are spaced 4 days apart, so about 4–5 days of clothes are enough. Each wash is timed to dry overnight or over a long stretch out. Washer and dryer access at each hotel has not been confirmed; ask at the front desk on check-in.",
+        "zh": "每隔4天洗一次，带4–5天的衣服就够。每次都安排在能晾一整夜或出门很久的时候。各酒店有没有洗衣机、烘干机还没确认，入住时问一下前台。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Wed Dec 23 · 16:45",
+            "zh": "12月23日 周三 · 16:45"
+          },
+          "desc": {
+            "en": "Started on return from Liwan Plaza; hung up before dinner at 18:30. Dries overnight.",
+            "zh": "从荔湾广场回到酒店就洗上，18:30出门吃晚饭前晾好，晾一整夜。"
+          },
+          "meta": {
+            "en": "Atour (亚朵)",
+            "zh": "亚朵酒店"
+          },
+          "day": "2026-12-23"
+        },
+        {
+          "title": {
+            "en": "Sun Dec 27 · 17:30",
+            "zh": "12月27日 周日 · 17:30"
+          },
+          "desc": {
+            "en": "Started on return from Grandview Mall, the first evening at K Hotel; hung up before dinner at 18:30.",
+            "zh": "搬到K Hotel第一晚，从正佳回到酒店就洗上，18:30出门吃晚饭前晾好。"
+          },
+          "meta": {
+            "en": "K Hotel, Tianhe",
+            "zh": "天河 K Hotel"
+          },
+          "day": "2026-12-27"
+        },
+        {
+          "title": {
+            "en": "Thu Dec 31 · 09:00",
+            "zh": "12月31日 周四 · 09:00"
+          },
+          "desc": {
+            "en": "Started first thing; hung up before leaving for Dian Dou De at 10:00. Dries while out until evening.",
+            "zh": "起床先洗上，10:00出门去点都德前晾好，白天出门时慢慢晾干。"
+          },
+          "meta": {
+            "en": "K Hotel, Tianhe",
+            "zh": "天河 K Hotel"
+          },
+          "day": "2026-12-31"
+        },
+        {
+          "title": {
+            "en": "Mon Jan 4 · 09:30",
+            "zh": "1月4日 周一 · 09:30"
+          },
+          "desc": {
+            "en": "Last wash, on the free day; hung up by 11:00 so everything is dry for packing at 19:00.",
+            "zh": "最后一次，自由活动日上午洗，11:00前晾好，晚上19:00收拾行李时都干了。"
+          },
+          "meta": {
+            "en": "K Hotel, Tianhe",
+            "zh": "天河 K Hotel"
+          },
+          "day": "2027-01-04"
+        }
+      ]
+    },
+    {
       "id": "metro",
       "icon": "fa-train-subway",
       "title": {
