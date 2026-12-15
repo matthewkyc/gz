@@ -532,8 +532,8 @@
             "zh": "周一至六07:30–18:00，周日休息；饭点排队长"
           },
           "when": {
-            "en": "Dec 30 13:30 (milk tea to go)",
-            "zh": "12/30 13:30（外带奶茶）"
+            "en": "Dec 30 13:00 (milk tea to go)",
+            "zh": "12/30 13:00（外带奶茶）"
           },
           "placeId": "lan-fong-yuen-central",
           "heading": {
@@ -563,8 +563,8 @@
             "zh": "约07:00–21:00/22:00；排队中到长"
           },
           "when": {
-            "en": "Dec 30 14:35 (Wan Chai ice café)",
-            "zh": "12/30 14:35（湾仔冰室）"
+            "en": "Dec 30 10:55 (Wan Chai, before lunch)",
+            "zh": "12/30 10:55（湾仔，午饭前）"
           },
           "placeId": "capital-cafe-wanchai"
         },
