@@ -666,6 +666,160 @@
         },
         {
           "title": {
+            "en": "Yaxin Four Seasons Drinks (亚信四季饮)",
+            "zh": "亚信四季饮"
+          },
+          "desc": {
+            "en": "Order from the 奶花 (milk-cap) series. From a Guangzhou locals' must-drink list; 茶理宜世 (above) is on it too.",
+            "zh": "推荐奶花系列。出自广州本地人必喝饮料店清单，上面的茶理宜世也在榜上。"
+          },
+          "badge": {
+            "en": "Milk tea",
+            "zh": "奶茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          },
+          "heading": {
+            "en": "Local favourites (本地人推荐)",
+            "zh": "本地人推荐"
+          }
+        },
+        {
+          "title": {
+            "en": "Yuen Yeung (鸳鸯)",
+            "zh": "鸳鸯"
+          },
+          "desc": {
+            "en": "Order lemon tea or HK milk tea (港奶).",
+            "zh": "推荐柠檬茶、港奶。"
+          },
+          "badge": {
+            "en": "Lemon tea · HK milk tea",
+            "zh": "柠檬茶 · 港式奶茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Zhuan'er HK-style Drinks (专二港式饮品店)",
+            "zh": "专二港式饮品店"
+          },
+          "desc": {
+            "en": "Order lemon tea or HK milk tea (港奶).",
+            "zh": "推荐柠檬茶、港奶。"
+          },
+          "badge": {
+            "en": "Lemon tea · HK milk tea",
+            "zh": "柠檬茶 · 港式奶茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Ah Ma Handmade (阿嬷手作)",
+            "zh": "阿嬷手作"
+          },
+          "desc": {
+            "en": "Order 打米麻薯 (pounded-rice mochi drink) or 老椰清补凉 (coconut sweet soup).",
+            "zh": "推荐打米麻薯、老椰清补凉。"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Haa Zaak Saan (夏摘山)",
+            "zh": "夏摘山"
+          },
+          "desc": {
+            "en": "Order 岭南三花桃李.",
+            "zh": "推荐岭南三花桃李。"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Bao Zhu Gong (煲珠公)",
+            "zh": "煲珠公"
+          },
+          "desc": {
+            "en": "Order 珍珠水牛奶 (pearl buffalo-milk tea).",
+            "zh": "推荐珍珠水牛奶。"
+          },
+          "badge": {
+            "en": "Milk tea",
+            "zh": "奶茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Li Yuan (荔园)",
+            "zh": "荔园"
+          },
+          "desc": {
+            "en": "Order traditional silk-stocking milk tea (传统丝袜奶茶).",
+            "zh": "推荐传统丝袜奶茶。"
+          },
+          "badge": {
+            "en": "HK milk tea",
+            "zh": "港式奶茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "Baozang Lüzhou (宝藏绿洲)",
+            "zh": "宝藏绿洲"
+          },
+          "desc": {
+            "en": "Order 丛林草莓 (jungle strawberry).",
+            "zh": "推荐丛林草莓。"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
+            "en": "HERO TEA (英歌魂)",
+            "zh": "英歌魂"
+          },
+          "desc": {
+            "en": "Order 青芒油柑 (green mango and yuzhi berry) or 白桃沁雪 (white peach).",
+            "zh": "推荐青芒油柑、白桃沁雪。"
+          },
+          "badge": {
+            "en": "Fruit tea",
+            "zh": "果茶"
+          },
+          "when": {
+            "en": "Branch not pinned yet",
+            "zh": "门店暂未定位"
+          }
+        },
+        {
+          "title": {
             "en": "Ordering words",
             "zh": "点单用语"
           },
