@@ -77,6 +77,8 @@ const UI = {
   copyAddress: { en: "Copy", zh: "复制" },
   copied: { en: "Copied", zh: "已复制" },
   call: { en: "Call", zh: "电话" },
+  offline: { en: "Offline", zh: "离线" },
+  offlineHint: { en: "No connection. Showing the saved copy.", zh: "没有网络，显示已保存的版本。" },
   hotelNote: {
     en: "Addresses are from Google Maps; they should be checked against the booking confirmations.",
     zh: "地址来自 Google 地图，请以订房确认信为准。",

@@ -97,6 +97,19 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .brand-sub i { color: var(--accent); margin-right: 3px; }
 .brand-sub .sep { margin: 0 6px; color: var(--ink3); }
+.offline-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  white-space: nowrap;
+}
 .globe {
   flex: 0 0 auto;
   display: inline-flex;

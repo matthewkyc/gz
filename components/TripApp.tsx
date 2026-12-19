@@ -7,6 +7,7 @@ import Header from "./Header";
 import DayPager from "./DayPager";
 import PlaceDrawer from "./PlaceDrawer";
 import MenuSheet from "./MenuSheet";
+import { useServiceWorker } from "./Offline";
 
 export interface OpenPlace { id: string; day: number }
 
@@ -27,6 +28,7 @@ function initialIndex(trip: Trip) {
 }
 
 function Shell({ trip, places, guides }: { trip: Trip; places: Places; guides: GuideSection[] }) {
+  useServiceWorker();
   const [index, setIndex] = useState(0);
   const [dir, setDir] = useState(0);
   const [open, setOpen] = useState<OpenPlace | null>(null);

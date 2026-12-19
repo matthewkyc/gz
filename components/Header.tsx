@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useLang } from "@/lib/i18n";
 import { parts, todayIso } from "@/lib/dates";
 import type { Trip } from "@/lib/types";
+import { OfflinePill } from "./Offline";
 
 export default function Header({ trip, index, onSelect, onMenu }: { trip: Trip; index: number; onSelect: (i: number) => void; onMenu: () => void }) {
   const { lang, setLang, t, ui } = useLang();
@@ -28,6 +29,7 @@ export default function Header({ trip, index, onSelect, onMenu }: { trip: Trip; 
           <span className="brand-title">{t(trip.title)}</span>
         </div>
         <div className="top-actions">
+        <OfflinePill />
         <button
           type="button"
           className="globe"
