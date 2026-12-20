@@ -435,5 +435,11 @@
     ],
     "lat": 23.124495,
     "lng": 113.233804
+  },
+  "voco-guangzhou-shifu": {
+    "rating": 4.3,
+    "reviewCount": 179,
+    "lat": 23.1131195,
+    "lng": 113.2454477
   }
 }

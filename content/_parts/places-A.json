@@ -1819,5 +1819,44 @@
       "en": "Entry usually stops around 17:00; check before setting off. Kids must be accompanied.",
       "zh": "一般17:00左右停止入场，出发前确认；小孩要有人陪同。"
     }
+  },
+  {
+    "id": "voco-guangzhou-shifu",
+    "aliases": [
+      "voco广州十甫（十甫路188号）"
+    ],
+    "kind": "hotel",
+    "name": {
+      "en": "voco Guangzhou Shifu",
+      "zh": "voco广州十甫"
+    },
+    "city": "Guangzhou",
+    "query": "voco Guangzhou Shifu, 188 Shifu Road, Liwan, Guangzhou",
+    "lat": 23.1131195,
+    "lng": 113.2454477,
+    "summary": {
+      "en": "4-star hotel in the Shangxiajiu district, on Shifu Road.",
+      "zh": "上下九一带的四星酒店，在十甫路上。"
+    },
+    "why": {
+      "en": "Sits in the Shangxiajiu shopping district, about a 10-minute walk from Huangsha metro station, so it can be seen on the way along the pedestrian street. Google Maps lists it at 4.3 from 179 reviews.",
+      "zh": "在上下九商业区内，离黄沙地铁站步行约10分钟，走上下九步行街时顺路可以看看。Google地图评分4.3（179条评价）。"
+    },
+    "highlights": {
+      "en": [
+        "On Shifu Road, in the Shangxiajiu district",
+        "About 10 min walk from Huangsha metro",
+        "Lobby and café stop on the pedestrian street walk"
+      ],
+      "zh": [
+        "在十甫路上，上下九商业区内",
+        "离黄沙地铁站步行约10分钟",
+        "走步行街时可进大堂、咖啡厅坐坐"
+      ]
+    },
+    "tips": {
+      "en": "Address: 188 Shifu Road (十甫路188号). Chinese name and entrance not confirmed; search “voco” on Amap (高德). The lobby has two steps at the ground-floor entrance and no ramp, according to one IHG review.",
+      "zh": "地址：十甫路188号。中文名和入口未确认，用高德搜“voco”。有IHG评论提到一楼入口有两级台阶、没有坡道。"
+    }
   }
 ]

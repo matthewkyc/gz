@@ -3,7 +3,7 @@
   "dow": "Wed",
   "locked": true,
   "theme": "Xiguan old streets, walking east",
-  "intro": "Morning walk east: Pantang village, Liwan Lake, Lychee Bay, Xiguan mansions, Bruce Lee's home\nYongqingfang: boutiques and gifts (PICOCICI flagship)\nIce cream at Shun Kee; lunch at Tao Tao Ju\nAfternoon: Shangxiajiu arcades to Liwan Plaza\nDinner: Panxi Restaurant, then a walk along Lychee Bay",
+  "intro": "Morning walk east: Pantang village, Liwan Lake, Lychee Bay, Xiguan mansions, Bruce Lee's home\nYongqingfang: boutiques and gifts (PICOCICI flagship)\nIce cream at Shun Kee; lunch at Tao Tao Ju\nAfternoon: Shangxiajiu, a look at the voco, arcades to Liwan Plaza\nDinner: Panxi Restaurant, then a walk along Lychee Bay",
   "stay": 0,
   "items": [
     {
@@ -199,21 +199,32 @@
     },
     {
       "start": "14:20",
-      "end": "15:00",
-      "title": "Tao Tao Ju → Liwan Plaza",
-      "note": "Walk east along Shangxiajiu Pedestrian Street, arcades the whole way.",
+      "end": "15:15",
+      "title": "Tao Tao Ju → voco → Liwan Plaza",
+      "note": "Stop at the voco first, then walk east along Shangxiajiu Pedestrian Street, arcades the whole way.",
       "route": [
         {
           "time": "14:20",
+          "title": "voco Guangzhou Shifu (voco广州十甫（十甫路188号）)",
+          "walk": "Tao Tao Ju is on Dishifu Road; walk along Shifu Road, a few minutes",
+          "desc": "A 4-star hotel inside the Shangxiajiu district. Look into the lobby, sit down or have a coffee; a quick look from the door is also fine.",
+          "tags": [
+            "Photo spot"
+          ],
+          "optional": true,
+          "tip": "The hotel's Chinese name and entrance could not be confirmed. Search “voco” on Amap (高德). Skip it if time is short."
+        },
+        {
+          "time": "14:35",
           "title": "Lingnan Art Studio former residence (岭南艺苑故屋)",
-          "walk": "From Tao Tao Ju, turn into Zhanlu Zhijie; ~3 min walk",
+          "walk": "From the voco back to Shifu Road, then turn into Zhanlu Zhijie; ~3 min walk",
           "desc": "Former home and studio where Lingnan School painting masters ran their academy; a look from the door is enough.",
           "tags": [
             "Photo spot"
           ]
         },
         {
-          "time": "14:30",
+          "time": "14:45",
           "title": "Xiajiu Road arcades and Wenlan Lane (下九路骑楼、文澜巷)",
           "walk": "Back on the pedestrian street, heading east",
           "desc": "Shangxiajiu is Guangzhou's most complete arcade street. Wenlan Lane is where Qing-era Thirteen Hongs merchants founded the Wenlan Academy (文澜书院).",
@@ -222,7 +233,7 @@
           ]
         },
         {
-          "time": "14:40",
+          "time": "14:55",
           "title": "Hualin Temple and Hualin Jade Street (华林禅寺、华林玉器街)",
           "walk": "Turn north off Xiajiu Road, ~3 min",
           "desc": "The old temple and the jade street are side by side; take a look, then return to the pedestrian street.",
@@ -232,17 +243,17 @@
           "tip": "Hualin Temple's opening hours could not be confirmed. Go in if open; otherwise look from the gate."
         },
         {
-          "time": "15:00",
+          "time": "15:15",
           "title": "Liwan Plaza (荔湾广场)",
           "walk": "Back on the pedestrian street to the east end of Shangjiu Road"
         }
       ]
     },
     {
-      "start": "15:00",
+      "start": "15:15",
       "end": "16:30",
       "title": "Liwan Plaza (荔湾广场)",
-      "note": "Long-established mall with many jewellery, watch and small-goods shops; an hour and a half is allowed for browsing."
+      "note": "Long-established mall with many jewellery, watch and small-goods shops; an hour and a quarter is allowed for browsing."
     },
     {
       "start": "16:30",
