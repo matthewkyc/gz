@@ -3,52 +3,65 @@
   "dow": "Wed",
   "locked": true,
   "theme": "Xiguan old streets, walking east",
-  "intro": "Morning walk east: Pantang village, Liwan Lake, Lychee Bay, Xiguan mansions, Bruce Lee's home\nYongqingfang: boutiques and gifts (PICOCICI flagship)\nIce cream at Shun Kee; lunch at Tao Tao Ju\nAfternoon: Shangxiajiu, a look at the voco, arcades to Liwan Plaza\nDinner: Panxi Restaurant, then a walk along Lychee Bay",
+  "intro": "Leave at 09:30; breakfast: Guanlv Tea House (near Zhongshan 8 station), then taxi to Pantang Wuyue\nMorning walk east: Pantang village, Liwan Lake, Lychee Bay, Xiguan mansions, Bruce Lee's home\nYongqingfang: boutiques and gifts (PICOCICI flagship)\nLunch at Baohua Noodle Shop (Tao Tao Ju as back-up), Shun Kee ice cream after\nAfternoon: metro to Beijing Road for shopping and dessert\nDinner: Panxi Restaurant, then a walk along Lychee Bay",
   "stay": 0,
   "items": [
     {
-      "start": "08:00",
-      "end": "09:00",
-      "title": "Breakfast",
+      "start": "09:30",
+      "end": "09:45",
+      "title": "Hotel → Guanlv Tea House",
+      "note": "Taxi ~11 min (Google Maps, estimated from the hotel's approximate location); navigate to “观绿茶居” or “观绿路16号”. Google Maps shows the place as “Dama Private Kitchens (大妈私房菜)”."
+    },
+    {
+      "start": "09:45",
+      "end": "10:45",
+      "title": "Breakfast: Guanlv Tea House (观绿茶居)",
       "food": [
         {
-          "name": "Hotel breakfast",
-          "desc": "Saves the most time"
+          "name": "Guanlv Tea House (观绿茶居)",
+          "desc": "Local old-school dim sum at modest prices; reviews mention chicken feet in aged vinegar, preserved egg with tofu and fried taro."
         },
         {
-          "name": "Yinji Rice Rolls (银记肠粉)",
-          "desc": "Cloth-steamed rice rolls (布拉肠粉)"
+          "name": "Hotel breakfast",
+          "desc": "Back-up: saves the most time"
         },
         {
           "name": "Baohua Noodle Shop (宝华面店)",
-          "desc": "A morning bowl of bamboo-pole wonton noodles"
+          "desc": "Back-up: a morning bowl of bamboo-pole wonton noodles"
         },
         {
           "name": "Ng Zham Kee (伍湛记)",
-          "desc": "Longjin East Road; jidi congee with salted fried cakes. Opens 08:00."
+          "desc": "Back-up: Longjin East Road; jidi congee with salted fried dumplings. Opens 08:00."
         }
-      ]
+      ],
+      "note": "16 Guanlv Road, an old-style dim sum place near Zhongshan 8 metro station. Google Maps shows this spot as “Dama Private Kitchens (大妈私房菜)”, but visitors say it is Guanlv Tea House (Guanlv Road branch). Leave the hotel by taxi at 09:30, ~11 min (estimated from the hotel's approximate location; follow Amap). Taxi to Pantang Wuyue after."
     },
     {
-      "start": "09:00",
-      "end": "13:10",
-      "title": "Morning: on foot east from the hotel",
-      "note": "All on foot, west to east, no backtracking. Nearly two hours are kept for Yongqingfang so the kids can browse boutiques and buy gifts.",
+      "start": "10:45",
+      "end": "11:00",
+      "title": "Guanlv Tea House → Pantang Wuyue",
+      "note": "Taxi ~12 min (Google Maps); navigate to “泮塘五约”. On foot for the rest of the morning, no more taxis."
+    },
+    {
+      "start": "11:00",
+      "end": "13:50",
+      "title": "Morning: on foot east from Pantang Wuyue",
+      "note": "After the taxi to Pantang Wuyue, all on foot, west to east, no backtracking. Every stop gets plenty of time, with rests in between. Breakfast is late, so only two snacks are kept (egg tarts and the food hall, both optional); skip the Cantonese Opera museum if time is short.",
       "route": [
         {
-          "time": "09:00",
+          "time": "11:00",
           "title": "Pantang Wuyue village (泮塘五约)",
           "section": "Pantang and Lychee Bay: old village, lake, canal, Xiguan mansions",
-          "walk": "~10–15 min walk from the hotel",
+          "walk": "Arrive by taxi; the village starts at the drop-off",
           "desc": "A village of about 900 years north of Liwan Lake; free and open all day. Lanes of ancestral halls, old houses and small shops, quieter than Yongqingfang.",
           "tags": [
             "打卡",
             "拍照"
           ],
-          "tip": "Mostly private homes: walk quietly and stay out of houses. Walking time assumes the Atour's approximate location; recheck once the hotel address is confirmed."
+          "tip": "Mostly private homes: walk quietly and stay out of houses."
         },
         {
-          "time": "09:20",
+          "time": "11:20",
           "title": "Liwan Lake Park (荔湾湖公园)",
           "walk": "Through the village southwards, into Liwan Lake Park by the north gate, ~5 min",
           "desc": "Lakeside stroll; see the small Qing-style garden Xiaohuafangzhai (小画舫斋). Elderly locals often sing Cantonese opera here.",
@@ -57,7 +70,7 @@
           ]
         },
         {
-          "time": "09:35",
+          "time": "11:45",
           "title": "Lychee Bay canal and Wenta Pagoda (荔枝湾涌、文塔)",
           "walk": "Follow the canal south",
           "desc": "Xiguan houses line both banks; walk to Wenta Pagoda for photos. Lychee Bay is the birthplace of sampan congee (艇仔粥).",
@@ -66,7 +79,7 @@
           ]
         },
         {
-          "time": "09:50",
+          "time": "12:05",
           "title": "Xiguan mansions on Fengyuan Street (逢源大街西关大屋)",
           "walk": "~5 min walk",
           "desc": "Sliding-bar gates (趟栊门) and Manchu stained-glass windows (满洲窗) of old Guangzhou's wealthy households.",
@@ -76,17 +89,19 @@
           ]
         },
         {
-          "time": "10:05",
+          "time": "12:20",
           "title": "Cantonese Opera Art Museum (粤剧艺术博物馆)",
           "section": "Enning Road and Yongqingfang: opera, Bruce Lee home, shops",
           "walk": "~10 min walk south to Enning Road",
           "desc": "Lingnan garden-style buildings; a quick visit is enough. Closed Mondays, open Wednesdays.",
           "tags": [
             "Photo spot"
-          ]
+          ],
+          "optional": true,
+          "tip": "Take a photo at the entrance or skip if time is short."
         },
         {
-          "time": "10:40",
+          "time": "12:50",
           "title": "Bruce Lee's Ancestral Home (李小龙祖居)",
           "walk": "Cross Enning Road, ~5 min, on Yongqing 1st Lane in Yongqingfang",
           "desc": "Go in for a look and photos.",
@@ -96,7 +111,7 @@
           ]
         },
         {
-          "time": "11:00",
+          "time": "13:05",
           "title": "Yongqingfang boutiques and creative shops (永庆坊精品店、文创小店)",
           "walk": "Browse slowly through the arcade lanes",
           "desc": "Qilou (arcade buildings) are a Lingnan street form: ground-floor shops are set back, and the upper floors project over the pavement on a row of columns, so the walkway below is shaded from sun and rain. Yongqingfang is a block of restored qilou and old Xiguan houses, mainly Yongqing 1st Lane, Yongqing 2nd Lane and Fushang Lane: narrow lanes, grey-brick walls, sliding-bar gates, packed with creative-design shops, handmade-craft stalls and intangible-heritage gift shops. Fushang Lane has the PICOCICI global flagship store, selling Sanrio, Disney and Chiikawa merchandise, a sure hit with the kids.",
@@ -106,160 +121,126 @@
           "tip": "PICOCICI details are from summer 2026 reports. Other small shops change quickly; buy when something appeals."
         },
         {
-          "time": "11:45",
-          "title": "Coffee",
-          "section": "Snack trail: coffee, egg tarts, ice cream, ice bar",
-          "walk": "Inside Yongqingfang",
-          "tags": [
-            "Photo spot"
-          ],
-          "tip": "Yongqingfang shop details are from a 2022 guide; some shops may have changed. Check on site.",
-          "food": [
-            {
-              "name": "Gonglu Coffee (公路咖啡)",
-              "desc": "Caffeine-free drinks can be ordered for the kids"
-            },
-            {
-              "name": "Claypot latte (煲仔拿铁)",
-              "desc": "Latte served in a clay pot; very photogenic",
-              "dish": true
-            }
-          ]
-        },
-        {
-          "time": "12:05",
+          "time": "13:30",
           "title": "Jiale Egg Tart King (嘉乐蛋挞王)",
           "walk": "Inside Yongqingfang",
           "desc": "Egg tarts in 8 flavours; buy several and share.",
           "tags": [
             "Dessert"
-          ]
+          ],
+          "optional": true,
+          "section": "Snack trail: egg tarts, snacks"
         },
         {
-          "time": "12:15",
+          "time": "13:35",
           "title": "Yongqing Food Hall (永庆食集)",
           "walk": "Inside Yongqingfang; heritage snack brands under one roof",
           "desc": "Grandma's beef offal (阿婆牛杂), Bazhen pan-fried dumplings (八珍煎饺) and Hong Kong Yuanyang King (香港鸳鸯王) are all here. Try only one or two before lunch; one yuanyang milk tea can be shared.",
           "tags": [
             "Photo spot"
-          ]
+          ],
+          "optional": true
         },
         {
-          "time": "12:35",
-          "title": "Enning Ice Cream (恩宁雪糕行)",
-          "walk": "Exit Yongqingfang to 69 Enning Road",
-          "desc": "Local-flavour ice cream: chicken biscuit (鸡仔饼), ginger milk curd, Phoenix Dancong tea (凤凰单枞), milk tea. Next door, Enning Gongfei (恩宁公啡) is known for its “檬茶茶”: hand-pulled black tea with dried plum and lemon.",
-          "tags": [
-            "Dessert"
-          ]
-        },
-        {
-          "time": "12:50",
+          "time": "13:40",
           "title": "Enning Road arcade street (恩宁路骑楼街)",
-          "walk": "~10 min walk east along Enning Road",
-          "desc": "Old arcade streetscape all the way; photos on the move. At the east end, Shun Kee is just off Baohua Road; Tao Tao Ju on Dishifu Road is a few minutes further.",
+          "walk": "~10 min walk east along Enning Road (Google Maps)",
+          "desc": "Old arcade streetscape all the way; photos on the move. At the east end, turn into Baohua Road; Baohua Noodle Shop is on it, just in time for lunch.",
           "tags": [
             "Photos"
-          ]
-        },
-        {
-          "time": "12:55",
-          "title": "Shun Kee Ice Bar (顺记冰室)",
-          "walk": "At the east end of Enning Road, turn into Baohua Road; ~3 min walk to No. 85.",
-          "desc": "Classic ice bar; coconut and mango ice cream are the signatures. Enning ice cream was just had, so one cup is shared.",
-          "tags": [
-            "Dessert"
           ]
         }
       ]
     },
     {
-      "start": "13:10",
-      "end": "14:20",
-      "title": "Lunch: Tao Tao Ju (陶陶居), Dishifu Road",
-      "note": "The flagship, open since 1880; Shangxiajiu Pedestrian Street is right outside. ~3 min walk from Shun Kee. After 13:00 on a Wednesday the lunch peak is easing and queues are much shorter. Take a queue number on arrival.",
+      "start": "13:50",
+      "end": "14:35",
+      "title": "Lunch: Baohua Noodle Shop (宝华面店), Baohua Road",
+      "note": "Long-established wonton noodle shop on Baohua Road, ~10 min walk from Yongqingfang. Noodles are light, so the morning's snacks won't be too much. Opening hours not found; confirm on Amap (高德) before going. Use the back-ups if you don't want noodles.",
       "food": [
         {
-          "name": "Shrimp dumplings (鲜虾饺皇)",
-          "desc": "A teahouse essential",
+          "name": "Baohua Noodle Shop (宝华面店)",
+          "desc": "Old-style wonton noodle shop on Baohua Road"
+        },
+        {
+          "name": "Bamboo-pole wonton noodles (竹升云吞面)",
           "dish": true
         },
         {
-          "name": "Char siu buns, chicken feet (叉烧包、凤爪)",
-          "desc": "Classic dim sum",
-          "dish": true
+          "name": "Shun Kee Ice Bar (顺记冰室)",
+          "desc": "Back-up (dessert after lunch): 85 Baohua Road; coconut and mango ice cream are the signatures; share one cup."
         },
         {
-          "name": "Malay sponge cake, red rice roll (马拉糕、红米肠)",
-          "desc": "One sweet, one savoury",
-          "dish": true
-        }
-      ],
-      "tip": "Old teahouses usually charge a per-person tea fee; expect it before sitting down."
-    },
-    {
-      "start": "14:20",
-      "end": "15:15",
-      "title": "Tao Tao Ju → voco → Liwan Plaza",
-      "note": "Stop at the voco first, then walk east along Shangxiajiu Pedestrian Street, arcades the whole way.",
-      "route": [
-        {
-          "time": "14:20",
-          "title": "voco Guangzhou Shifu (voco广州十甫（十甫路188号）)",
-          "walk": "Tao Tao Ju is on Dishifu Road; walk along Shifu Road, a few minutes",
-          "desc": "A 4-star hotel inside the Shangxiajiu district. Look into the lobby, sit down or have a coffee; a quick look from the door is also fine.",
-          "tags": [
-            "Photo spot"
-          ],
-          "optional": true,
-          "tip": "The hotel's Chinese name and entrance could not be confirmed. Search “voco” on Amap (高德). Skip it if time is short."
+          "name": "Tao Tao Ju (陶陶居)",
+          "desc": "Back-up: Dishifu Road, the flagship teahouse open since 1880. After 13:00 on a Wednesday queues are shorter; take a number on arrival."
         },
         {
-          "time": "14:35",
-          "title": "Lingnan Art Studio former residence (岭南艺苑故屋)",
-          "walk": "From the voco back to Shifu Road, then turn into Zhanlu Zhijie; ~3 min walk",
-          "desc": "Former home and studio where Lingnan School painting masters ran their academy; a look from the door is enough.",
-          "tags": [
-            "Photo spot"
-          ]
+          "name": "Chen Tim Kee (陈添记)",
+          "desc": "Back-up: in a Baohua Road alley, famous for crunchy fish skin"
         },
         {
-          "time": "14:45",
-          "title": "Xiajiu Road arcades and Wenlan Lane (下九路骑楼、文澜巷)",
-          "walk": "Back on the pedestrian street, heading east",
-          "desc": "Shangxiajiu is Guangzhou's most complete arcade street. Wenlan Lane is where Qing-era Thirteen Hongs merchants founded the Wenlan Academy (文澜书院).",
-          "tags": [
-            "Photos"
-          ]
-        },
-        {
-          "time": "14:55",
-          "title": "Hualin Temple and Hualin Jade Street (华林禅寺、华林玉器街)",
-          "walk": "Turn north off Xiajiu Road, ~3 min",
-          "desc": "The old temple and the jade street are side by side; take a look, then return to the pedestrian street.",
-          "tags": [
-            "Photo spot"
-          ],
-          "tip": "Hualin Temple's opening hours could not be confirmed. Go in if open; otherwise look from the gate."
-        },
-        {
-          "time": "15:15",
-          "title": "Liwan Plaza (荔湾广场)",
-          "walk": "Back on the pedestrian street to the east end of Shangjiu Road"
+          "name": "Nanxin Dessert (南信甜品)",
+          "desc": "Back-up: Dishifu Road; Xiguan's best-known milk desserts; good as a sweet finish"
         }
       ]
     },
     {
-      "start": "15:15",
-      "end": "16:30",
-      "title": "Liwan Plaza (荔湾广场)",
-      "note": "Long-established mall with many jewellery, watch and small-goods shops; an hour and a quarter is allowed for browsing."
+      "start": "14:35",
+      "end": "15:05",
+      "title": "Baohua Noodle Shop → Beijing Road (metro)",
+      "note": "Walk ~7 min (260 m, Google Maps) to Changshou Road station, exit B. Take Metro Line 1 towards Guangzhou East Railway Station to Gongyuanqian (about 3 stops, ~10 min). Leave by exit D and walk ~340 m to Beijing Road Pedestrian Street (check exits and route on Amap (高德), the metro app or station signs)."
     },
     {
-      "start": "16:30",
+      "start": "15:05",
+      "end": "16:15",
+      "title": "Beijing Road: shopping, dessert",
+      "note": "Shopping only, no sights: the ancient road ruins have been seen already, and Dafo Temple is skipped (it is close to the street if you want to add it).",
+      "route": [
+        {
+          "time": "15:05",
+          "title": "Beijing Road Pedestrian Street (北京路步行街)",
+          "walk": "~45 min of browsing",
+          "desc": "Arcade buildings, malls and brand stores; take it slowly.",
+          "tags": [
+            "Shopping"
+          ],
+          "tip": "Crowded; belongings should be watched.",
+          "food": [
+            {
+              "name": "LINLEE (林里（北京路店）)",
+              "desc": "168 Beijing Road; Guangzhou’s best-known hand-pounded lemon tea, to drink on the walk."
+            }
+          ],
+          "section": "Beijing Road: shopping, dessert"
+        },
+        {
+          "time": "15:50",
+          "title": "Dessert",
+          "section": "Dessert",
+          "walk": "South end of the pedestrian street",
+          "desc": "Noodles were just eaten, so this is optional; otherwise take the metro straight back.",
+          "tags": [
+            "Dessert"
+          ],
+          "optional": true,
+          "food": [
+            {
+              "name": "Wu Dai Tong Tang (五代同糖（北京路店）)",
+              "desc": "147 Beijing Road, on the street's south end; mango pomelo sago shaved ice, milk mochi"
+            },
+            {
+              "name": "Ming Ji Dessert (明记甜品（文明路店）)",
+              "desc": "Back-up: 205 Wenming Road; peach-gum papaya milk, mango double-skin milk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": "16:15",
       "end": "16:45",
-      "title": "Liwan Plaza → Hotel",
-      "note": "Taxi from the entrance, ~10–15 min; slower in evening traffic. Back at the hotel around 16:45."
+      "title": "Beijing Road → Hotel (metro)",
+      "note": "Walk ~5 min back to Gongyuanqian station, take Line 1 towards Xilang to Changshou Road (about 3 stops), then walk to the hotel (the same route as on Dec 21). Laundry goes on first when back at the hotel."
     },
     {
       "start": "16:45",

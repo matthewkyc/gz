@@ -441,5 +441,23 @@
     "reviewCount": 179,
     "lat": 23.1131195,
     "lng": 113.2454477
+  },
+  "guanlv-tea-house": {
+    "rating": 4.3,
+    "reviewCount": 7,
+    "lat": 23.11879,
+    "lng": 113.254575,
+    "reviews": [
+      {
+        "author": "Ken Chong",
+        "when": "a year ago",
+        "text": "Old school dimsum dining place."
+      },
+      {
+        "author": "Kennie Yau",
+        "when": "10 months ago",
+        "text": "Local Dim Sum place, the name is wrong in this location, it should be 观绿茶居 （观绿路店）。"
+      }
+    ]
   }
 }

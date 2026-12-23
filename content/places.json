@@ -3360,6 +3360,59 @@
     "thumb": "/places/thumb/guangzhou-restaurant-wenchang.jpg"
   },
   {
+    "id": "guanlv-tea-house",
+    "aliases": [
+      "观绿茶居"
+    ],
+    "kind": "food",
+    "name": {
+      "en": "Guanlv Tea House",
+      "zh": "观绿茶居"
+    },
+    "city": "Guangzhou",
+    "query": "观绿茶居 观绿路16号 广州",
+    "lat": 23.11879,
+    "lng": 113.254575,
+    "summary": {
+      "en": "Old-style local dim sum place on Guanlv Road, near Zhongshan 8 station.",
+      "zh": "观绿路上的老式点心店，在中山八站附近。"
+    },
+    "why": {
+      "en": "A local, affordable dim sum place away from the tourist teahouses. Reviewers on Google Maps call it old-school, and one liked the chicken feet in aged vinegar, preserved egg with tofu and fried taro.",
+      "zh": "不在游客茶楼区的本地点心店，价格不贵。Google地图上的评价说它是老式点心店，有人推荐老醋泡凤爪、皮蛋豆腐和炸芋头。"
+    },
+    "highlights": {
+      "en": [
+        "Local old-school dim sum",
+        "Affordable prices",
+        "Chicken feet in aged vinegar, preserved egg with tofu, fried taro (from reviews)"
+      ],
+      "zh": [
+        "本地老式点心",
+        "价格不贵",
+        "老醋泡凤爪、皮蛋豆腐、炸芋头（来自评价）"
+      ]
+    },
+    "tips": {
+      "en": "Google Maps lists this address as “Dama Private Kitchens (大妈私房菜)”; a visitor note says the real name is 观绿茶居 (观绿路店). Address: 16 Guanlv Road, Yuexiu. Phone +86 20 8184 9866. Opening hours not found; confirm on Amap (高德) before going.",
+      "zh": "Google地图把这个地址显示成“大妈私房菜”，有游客留言说真名是观绿茶居（观绿路店）。地址：越秀区观绿路16号。电话+86 20 8184 9866。营业时间没查到，去之前用高德确认。"
+    },
+    "rating": 4.3,
+    "reviewCount": 7,
+    "reviews": [
+      {
+        "author": "Ken Chong",
+        "when": "a year ago",
+        "text": "Old school dimsum dining place."
+      },
+      {
+        "author": "Kennie Yau",
+        "when": "10 months ago",
+        "text": "Local Dim Sum place, the name is wrong in this location, it should be 观绿茶居 （观绿路店）。"
+      }
+    ]
+  },
+  {
     "id": "hang-wan-lau-lingnan-tiandi",
     "aliases": [
       "行运楼"
@@ -7481,7 +7534,8 @@
   {
     "id": "tao-tao-ju-dishifu",
     "aliases": [
-      "午餐：陶陶居（第十甫路）"
+      "午餐：陶陶居（第十甫路）",
+      "陶陶居"
     ],
     "kind": "food",
     "name": {
